@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+chromadb
+openai
+google-generativeai
+pymupdf
+requests
+python-multipart
+pydantic
+python-dotenv
